@@ -1,6 +1,6 @@
 {
-  "versao": "1.11.0",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.11.0.zip.b64",
-  "sha256": "cacefb6289b9d050ccf8c9a06bdbf0023a4e86ce8008780a7fdeb9e0b7797b4d",
-  "notas": "Navegador proprio meu, senhor: busca, site, imagem e video abrem dentro da interface, na esquerda; fotos aparecem dentro da conversa, clique pra ampliar. Botao maximizar a conversa, botao anexar material (imagem, PDF, texto), nucleo um pouco menor e tela cheia so o app, sem barra de tarefas e sem o escrito Chester, Esc volta."
+  "versao": "1.11.1",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.11.1.zip.b64",
+  "sha256": "274d47b5cf2647c8ca87def44ee9efc5f47a2f9ba5b2bf28ea7d86fb84cc94aa",
+  "notas": "Cubo fluido, senhor: otimizei o nucleo cubo que vibrava e lagava, e agora o pulso e so no cubo, a base fica normal e parada. Junto vem tudo da 1.11.0: navegador proprio, fotos na conversa, maximizar, anexos, nucleo menor e tela cheia so o app."
 }
