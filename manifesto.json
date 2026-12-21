@@ -1,6 +1,6 @@
 {
-  "versao": "1.6.1",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.6.1.zip.b64",
-  "sha256": "a0737215dfd3057aedf39a194c97c0d74abe5e73ce583774cbc6e2c42b3e7afd",
-  "notas": "Design novo Chester Noir: vidro escuro transparente em tudo, conversa na esquerda, barra em pilula na direita, seus nucleos no centro e na galeria, cor do nucleo trocavel ate por voz. Correcao: a 1.6.0 nao instalava por causa do formato das imagens dos nucleos; agora vai."
+  "versao": "1.6.2",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.6.2.zip.b64",
+  "sha256": "9456ff0f6e0e4d6db5f3a602694c665e3f321b60c7d76dcb3a32e3883191715a",
+  "notas": "Design novo Chester Noir: vidro escuro transparente em tudo, conversa na esquerda, barra em pilula na direita, seus nucleos no centro e na galeria, cor do nucleo trocavel ate por voz. Pacote bem mais leve e correcao do cache que travava a atualizacao."
 }
