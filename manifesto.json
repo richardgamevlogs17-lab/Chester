@@ -1,6 +1,6 @@
 {
-  "versao": "1.2.1",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.2.1.zip.b64",
-  "sha256": "3aab4c02d9728fa34c0aba9e73792a90c3594640a99f246f48e255ac68447f83",
-  "notas": "Agora meu nome no canto da tela é Chester"
+  "versao": "1.3.0",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.3.0.zip.b64",
+  "sha256": "f250d87395a281108a38a779d5a68e18a918859a124eae8f039fafa3bd855413",
+  "notas": "Memoria permanente: lembro de voce entre conversas e esqueco se pedir. Lembretes falam sozinhos na hora. Volume, brilho e musica por voz. Tirei a area Sobre das configuracoes."
 }
