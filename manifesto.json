@@ -1,6 +1,6 @@
 {
-  "versao": "1.13.0",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.13.0.zip.b64",
-  "sha256": "8649cf49d8c252a310a74275dac7ee8fac8ef35802a1e12951a6692e25c2ee88",
-  "notas": "Corrigido, senhor: foto pedida aparece dentro da conversa, nunca no seu navegador sem voce pedir, com tres fontes de imagem. Tela cheia de verdade agora, sem barra de tarefas e sem o escrito Chester, Esc volta. O olho saiu: entrou a esfera armilar dourada detalhada, aneis girando com eixo inclinado. Zoom no nucleo tambem nas teclas mais e menos."
+  "versao": "1.13.1",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.13.1.zip.b64",
+  "sha256": "848f03cef11c8bdab7365515111b166bc2f738fef6f81c480df9ef045b4f2c34",
+  "notas": "Icone proprio do Chester, senhor: esfera armilar dourada em fundo preto no atalho da area de trabalho, no lugar da engrenagem e do nome Jarvis. Ao abrir, o atalho antigo vira Chester sozinho."
 }
