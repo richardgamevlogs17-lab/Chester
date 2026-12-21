@@ -1,6 +1,6 @@
 {
-  "versao": "1.4.0",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.4.0.zip.b64",
-  "sha256": "133c7200148bcba1aa6fc2237ea0f9fb5d1d8e5a3eb3ce734f29dcbcf5ec82fb",
-  "notas": "Agora da pra conversar por texto: escreve no campo embaixo da tela, aperta Enter ou Enviar, e eu respondo em voz e na tela. A conversa por voz continua igual."
+  "versao": "1.5.0",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.5.0.zip.b64",
+  "sha256": "d5e077d6aa567cdc7212b00e2067a83c076b05d6f4857e16e205d0a406f1de2b",
+  "notas": "Agora busco imagens e abro sites como o arena.ai (login e senha sao seus). Tecla M muta e desmuta o microfone. Virei agente mesmo: planejo e executo os passos ate terminar. E pop-ups imersivos na tela: horario pequenininho, noticias grandao."
 }
