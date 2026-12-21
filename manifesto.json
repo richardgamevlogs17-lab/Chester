@@ -1,6 +1,6 @@
 {
-  "versao": "1.6.2",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.6.2.zip.b64",
-  "sha256": "9456ff0f6e0e4d6db5f3a602694c665e3f321b60c7d76dcb3a32e3883191715a",
-  "notas": "Design novo Chester Noir: vidro escuro transparente em tudo, conversa na esquerda, barra em pilula na direita, seus nucleos no centro e na galeria, cor do nucleo trocavel ate por voz. Pacote bem mais leve e correcao do cache que travava a atualizacao."
+  "versao": "1.6.3",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.6.3.zip.b64",
+  "sha256": "fe0c24dac23c0a6453ddbda72464b19dea73b48913a964f38d8fbd87df1d6d3f",
+  "notas": "Correcao de abertura: a janela nunca mais fecha por erro de interface; se algo falhar, abre pagina minima e avisa. Design Chester Noir continua."
 }
