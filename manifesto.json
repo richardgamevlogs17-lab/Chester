@@ -1,6 +1,6 @@
 {
-  "versao": "1.8.0",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.8.0.zip.b64",
-  "sha256": "2199372fd716ac2e8798e983695c034af86ee42591f442c803502051278f3dbb",
-  "notas": "Nucleos 3D fieis as suas imagens, senhor: cubo orbital, esfera de circuitos, maos de particulas e lotus dourada, girando e pulsando com a minha voz. Funciona sem internet e muda de cor se o senhor pedir."
+  "versao": "1.9.0",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.9.0.zip.b64",
+  "sha256": "e50b50b31b60778075bd2edce7391ec2a1436273e262e4d9613e1c5c00c5a31a",
+  "notas": "Busca consertada, senhor: agora pesquiso em varios buscadores, leio paginas, vejo clima com datas, noticias, busco imagens e videos no YouTube e leio transcricao de video com legenda. Pop-up mostra imagem. E cada nucleo anima diferente ouvindo, pensando e falando."
 }
