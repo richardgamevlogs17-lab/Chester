@@ -1,6 +1,6 @@
 {
-  "versao": "1.9.0",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.9.0.zip.b64",
-  "sha256": "e50b50b31b60778075bd2edce7391ec2a1436273e262e4d9613e1c5c00c5a31a",
-  "notas": "Busca consertada, senhor: agora pesquiso em varios buscadores, leio paginas, vejo clima com datas, noticias, busco imagens e videos no YouTube e leio transcricao de video com legenda. Pop-up mostra imagem. E cada nucleo anima diferente ouvindo, pensando e falando."
+  "versao": "1.10.0",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.10.0.zip.b64",
+  "sha256": "b63762e72df6ef46e10c7a8165d88e6d69a88579585c3b8ad701c272aed9b9ec",
+  "notas": "Nucleo interativo, senhor: segue o mouse, clique pulsa, arrastar gira de varios angulos. Nucleos bem maiores, fundo limpo sem pixels ao redor, e botao novo na barra: modo visualizacao so com o nucleo falando."
 }
