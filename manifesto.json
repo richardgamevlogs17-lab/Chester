@@ -1,6 +1,6 @@
 {
-  "versao": "1.5.0",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.5.0.zip.b64",
-  "sha256": "d5e077d6aa567cdc7212b00e2067a83c076b05d6f4857e16e205d0a406f1de2b",
-  "notas": "Agora busco imagens e abro sites como o arena.ai (login e senha sao seus). Tecla M muta e desmuta o microfone. Virei agente mesmo: planejo e executo os passos ate terminar. E pop-ups imersivos na tela: horario pequenininho, noticias grandao."
+  "versao": "1.6.0",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.6.0.zip.b64",
+  "sha256": "16a9fe774a8addc6581459a82f7863cf3cd3a0afa1d42f791f6e544cc7fca5e7",
+  "notas": "Design novo Chester Noir: vidro escuro transparente em tudo, conversa na esquerda, barra em pilula na direita, seus nucleos no centro e na galeria, cor do nucleo trocavel ate por voz"
 }
