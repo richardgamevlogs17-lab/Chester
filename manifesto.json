@@ -1,6 +1,6 @@
 {
-  "versao": "1.16.0",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.0.zip.b64",
-  "sha256": "7a99deac434a506d0e525f8c5aa3635aac92b67a4fd8bd111a10fcaacab88cda",
-  "notas": "Navegador proprio de verdade, senhor: foto na conversa, busca/site/video no meu painel. Seu navegador so abre se o senhor clicar em abrir fora."
+  "versao": "1.16.1",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.1.zip.b64",
+  "sha256": "0487918fd84b29ba342f9cf75eba76981d0f54266e1ec9b5173050058416e33f",
+  "notas": "Limpeza de versoes antigas, senhor: ao atualizar, apago os arquivos das versoes velhas e deixo so a anterior como reserva, pra nao pesar o PC. Config, chave e memoria intactos."
 }
