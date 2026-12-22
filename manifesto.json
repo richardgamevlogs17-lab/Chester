@@ -1,6 +1,6 @@
 {
-  "versao": "1.16.6",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.6.zip.b64",
-  "sha256": "1b4d2b9904467422e769de152f838e3dc7fee2a6e4ebabf7bfbfd5929a5ab684",
-  "notas": "Correcao: arquivo navegador.py faltava no pacote e o Chester nao abria. Agora todo pacote inclui todos os arquivos, nenhum novo fica de fora."
+  "versao": "1.17.0",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.17.0.zip.b64",
+  "sha256": "0bdb0d8479750dda4dbdc7a5e95b6b76c62924db5d3a445642b870aedfcd32eb",
+  "notas": "Navegador de verdade dentro do Jarvis, tela toda com nucleo no canto: YouTube, arena.ai e todos os sites abrem e funcionam aqui dentro, sem embed e sem erro 153. Login fica salvo no navegador dele."
 }
