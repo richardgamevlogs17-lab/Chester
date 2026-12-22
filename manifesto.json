@@ -1,6 +1,6 @@
 {
-  "versao": "1.16.3",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.3.zip.b64",
-  "sha256": "48e51047d735b596f7cf02330cf3169d2d2e854ccd59b3edfba6983308927d90",
-  "notas": "Navegador aberto, senhor: eu vou pro canto superior esquerdo e o resto da tela e meu navegador, pro senhor usar ou me pedir pra usar."
+  "versao": "1.16.4",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.4.zip.b64",
+  "sha256": "964f6d11ffafbafdf3accbee3a5d1be524dd599d25d806810ca5337fa7224a2b",
+  "notas": "Navegador aberto: nucleo no canto superior esquerdo e resto meu navegador. Aba Aparencia com cores por swatch: nucleo, letras, bordas e fundo separados. Sem aba Spotify. Atalho Chester nao depende mais do jarvis-abrir.sh."
 }
