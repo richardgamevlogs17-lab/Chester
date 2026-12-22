@@ -1,6 +1,6 @@
 {
-  "versao": "1.15.1",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.15.1.zip.b64",
-  "sha256": "401f444180b2bcfa5e9a39b5ab18d8102962c53002a6a6800a9bc7cf3518bf04",
-  "notas": "Navegador proprio de verdade, senhor: busca, site, foto, video e ate pedir o navegador abre no meu painel. Nem por comando de terminal eu abro o seu navegador; ele so abre se o senhor pedir com essas palavras ou clicar em abrir fora."
+  "versao": "1.15.2",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.15.2.zip.b64",
+  "sha256": "4a38b9ba9c8902a7f64555873cdd5655a8a5a2319cc53e3be6190e2715fc5f40",
+  "notas": "Icone de volta, senhor: o atalho com a coroa e recriado em todas as pastas da area de trabalho a cada abertura e atualizacao."
 }
