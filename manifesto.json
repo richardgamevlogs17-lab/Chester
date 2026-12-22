@@ -1,6 +1,6 @@
 {
-  "versao": "1.16.1",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.1.zip.b64",
-  "sha256": "0487918fd84b29ba342f9cf75eba76981d0f54266e1ec9b5173050058416e33f",
-  "notas": "Limpeza de versoes antigas, senhor: ao atualizar, apago os arquivos das versoes velhas e deixo so a anterior como reserva, pra nao pesar o PC. Config, chave e memoria intactos."
+  "versao": "1.16.2",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.2.zip.b64",
+  "sha256": "fcfd01515eb89242242e1ac7547bb87d2d5005281cba8dab18771c1a858067db",
+  "notas": "Botao de PC na barra lateral, senhor: clique e meu navegador abre dentro do Jarvis. Quando o senhor pede uma busca, eu busco nele mesmo, nunca no seu."
 }
