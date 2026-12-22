@@ -1,6 +1,6 @@
 {
-  "versao": "1.17.0",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.17.0.zip.b64",
-  "sha256": "0bdb0d8479750dda4dbdc7a5e95b6b76c62924db5d3a445642b870aedfcd32eb",
-  "notas": "Navegador de verdade dentro do Jarvis, tela toda com nucleo no canto: YouTube, arena.ai e todos os sites abrem e funcionam aqui dentro, sem embed e sem erro 153. Login fica salvo no navegador dele."
+  "versao": "1.17.1",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.17.1.zip.b64",
+  "sha256": "affd8a50071cb0fca0c1fe4c8d3bbc0716a4f683877e79f2201afd8e2ed0016c",
+  "notas": "Navegador abre sites no MiniOS: sem DMABUF/sandbox que deixavam pagina branca, erro visivel em vez de branco, carregando indicado. Temas prontos e personalizar livre na Aparencia, e aparencia por voz: nucleo, cores das letras/bordas/fundo e tema."
 }
