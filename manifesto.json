@@ -1,6 +1,6 @@
 {
-  "versao": "1.15.2",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.15.2.zip.b64",
-  "sha256": "4a38b9ba9c8902a7f64555873cdd5655a8a5a2319cc53e3be6190e2715fc5f40",
-  "notas": "Icone de volta, senhor: o atalho com a coroa e recriado em todas as pastas da area de trabalho a cada abertura e atualizacao."
+  "versao": "1.15.3",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.15.3.zip.b64",
+  "sha256": "9649b28b2e68e9094474e1bfeddb8df3282fd9a21f06d569bb072af40b23e11b",
+  "notas": "Foto sempre na conversa, senhor: busca de imagem nunca abre seu navegador, e abrir fora agora pede seu Sim na tela."
 }
