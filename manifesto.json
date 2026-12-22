@@ -1,6 +1,6 @@
 {
-  "versao": "1.16.4",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.4.zip.b64",
-  "sha256": "964f6d11ffafbafdf3accbee3a5d1be524dd599d25d806810ca5337fa7224a2b",
-  "notas": "Navegador aberto: nucleo no canto superior esquerdo e resto meu navegador. Aba Aparencia com cores por swatch: nucleo, letras, bordas e fundo separados. Sem aba Spotify. Atalho Chester nao depende mais do jarvis-abrir.sh."
+  "versao": "1.16.5",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.5.zip.b64",
+  "sha256": "4d643c76eac9ccf220ee75dba6b26ed350a1dda593602fa7630bcfc44475c616",
+  "notas": "Busca testada ao vivo: clima, noticias, imagens, YouTube e leitura de pagina. Correcoes: Wikipedia nao bloqueia mais (429), titulo/resumo da busca certos, clima e noticias com fonte reserva, e DNS fake-IP de proxy/VPN nao bloqueia mais tudo."
 }
