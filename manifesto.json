@@ -1,6 +1,6 @@
 {
-  "versao": "1.17.2",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.17.2.zip.b64",
-  "sha256": "87512c3cf7e63fae991b88a2b34dc308623861c793cbb0b2e8a093b15ab58885",
-  "notas": "Navegador nao fica mais carregando para sempre: watchdog com retry limpando cache e erro visivel, loop de processo web com limite, aviso se faltarem certificados, nucleo leve com navegador aberto pra liberar CPU pro site."
+  "versao": "1.17.3",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.17.3.zip.b64",
+  "sha256": "b5979a98ef8cab640c3482f5a37a66b6c4fa42ae0aa2a89a6e15037e2840bbb1",
+  "notas": "Nucleos novos perfeitos da previa aprovada: buraco negro com lente gravitacional, fenix pena a pena, coracao de cristal lapidado e arvore da vida, no pedestal dourado."
 }
