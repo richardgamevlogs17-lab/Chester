@@ -1,6 +1,6 @@
 {
-  "versao": "1.17.1",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.17.1.zip.b64",
-  "sha256": "affd8a50071cb0fca0c1fe4c8d3bbc0716a4f683877e79f2201afd8e2ed0016c",
-  "notas": "Navegador abre sites no MiniOS: sem DMABUF/sandbox que deixavam pagina branca, erro visivel em vez de branco, carregando indicado. Temas prontos e personalizar livre na Aparencia, e aparencia por voz: nucleo, cores das letras/bordas/fundo e tema."
+  "versao": "1.17.2",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.17.2.zip.b64",
+  "sha256": "87512c3cf7e63fae991b88a2b34dc308623861c793cbb0b2e8a093b15ab58885",
+  "notas": "Navegador nao fica mais carregando para sempre: watchdog com retry limpando cache e erro visivel, loop de processo web com limite, aviso se faltarem certificados, nucleo leve com navegador aberto pra liberar CPU pro site."
 }
