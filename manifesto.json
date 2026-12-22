@@ -1,6 +1,6 @@
 {
-  "versao": "1.16.5",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.5.zip.b64",
-  "sha256": "4d643c76eac9ccf220ee75dba6b26ed350a1dda593602fa7630bcfc44475c616",
-  "notas": "Busca testada ao vivo: clima, noticias, imagens, YouTube e leitura de pagina. Correcoes: Wikipedia nao bloqueia mais (429), titulo/resumo da busca certos, clima e noticias com fonte reserva, e DNS fake-IP de proxy/VPN nao bloqueia mais tudo."
+  "versao": "1.16.6",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.16.6.zip.b64",
+  "sha256": "1b4d2b9904467422e769de152f838e3dc7fee2a6e4ebabf7bfbfd5929a5ab684",
+  "notas": "Correcao: arquivo navegador.py faltava no pacote e o Chester nao abria. Agora todo pacote inclui todos os arquivos, nenhum novo fica de fora."
 }
