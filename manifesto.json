@@ -1,6 +1,6 @@
 {
-  "versao": "1.14.1",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.14.1.zip.b64",
-  "sha256": "798631bae9cab2139e0b16b47c63a481fc61cc60e13b6f6df7f919041a0ffb56",
-  "notas": "Correcao da atualizacao, senhor: agora eu confiro a versao mais nova direto na fonte, sem cache, e digo as duas versoes. Junto vem tudo da anterior: quatro nucleos novos, Buraco Negro, Fenix, Arvore da Vida e Coracao de Cristal, e o icone de coroa dourada."
+  "versao": "1.15.1",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.15.1.zip.b64",
+  "sha256": "401f444180b2bcfa5e9a39b5ab18d8102962c53002a6a6800a9bc7cf3518bf04",
+  "notas": "Navegador proprio de verdade, senhor: busca, site, foto, video e ate pedir o navegador abre no meu painel. Nem por comando de terminal eu abro o seu navegador; ele so abre se o senhor pedir com essas palavras ou clicar em abrir fora."
 }
