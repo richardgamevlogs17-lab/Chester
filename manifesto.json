@@ -1,6 +1,6 @@
 {
-  "versao": "1.17.3",
-  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.17.3.zip.b64",
-  "sha256": "b5979a98ef8cab640c3482f5a37a66b6c4fa42ae0aa2a89a6e15037e2840bbb1",
-  "notas": "Nucleos novos perfeitos da previa aprovada: buraco negro com lente gravitacional, fenix pena a pena, coracao de cristal lapidado e arvore da vida, no pedestal dourado."
+  "versao": "1.18.0",
+  "url": "https://raw.githubusercontent.com/richardgamevlogs17-lab/Chester/main/jarvis-1.18.0.zip.b64",
+  "sha256": "602ee26c4fd0117e1056b8cb7ff3aef4321ded3ff9177c1cb1c7634d1894a794",
+  "notas": "Player proprio de video: todo video toca dentro do Chester (play, seek, volume, tela cheia), sem abrir a pagina do YouTube. Navegador interno mais leve, sem carregando eterno, com modo leitura para site que travar."
 }
